@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> ORURO </title>
+ <style>
+
+body{
+    margin:0;
+    background-color:green;
+    text-align:center;
+}
+.encabezado{
+
+    padding:15px;
+    position:relative;
+    color:white;
+    font-family:Georgia;
+}
+.escudo-izq {
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    width: 100px;
+}
+.escudo-der {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    width: 100px;
+}
+/* BOTONES VISUALES */
+.menu{
+    background-color:white;
+    padding:15px;
+}
+.menu a{
+    text-decoration:none;
+}
+
+.boton{
+    display:inline-block;
+    background-color:red;
+    color:white;
+    padding:10px 25px;
+    margin:10px;
+    border-radius:8px;
+    font-weight:bold;
+    font-family:Georgia;
+    cursor:pointer;
+}
+
+.boton:hover{
+    background-color:gold;
+    color:black;
+}
+.seccion{
+    padding:60px;
+    color:white;
+}
+.historia-texto{
+	background-color:white;
+	color:black;
+	padding:20px;
+	border-radius:10px;
+	text-aling:justify;
+}
+/* FORMULARIO */
+.formulario{
+    background-color:white;
+    color:black;
+    width:60%;
+    margin:auto;
+    padding:30px;
+    border-radius:15px;
+    text-align:left;
+}
+</style>
+
+</head>
+
+<body>
+<div class="encabezado">
+    <img src="escudo.png" class="escudo-izq">
+    <img src="descarga.jpg" class="escudo-der">
+   <h1 style="color:white;text-align:center;font-size:85px;"> ZOOLOGICO DE ORURO </h1>
+</div>
+<!-- MENÚ -->
+<div class="menu">
+    <a href="#inicio"><div class="boton">INICIO</div></a>
+    <a href="#historia"><div class="boton">HISTORIA</div></a>
+    <a href="#imágenes"><div class="boton">IMÁGENES</div></a>
+    <a href="#mapa"><div class="boton">MAPA</div></a>
+    
+</div>
+
+<!-- SECCIÓN INICIO -->
+<div id="inicio" class="seccion">
+    <h2 style=color:white>Inicio</h2>
+    <p style=color:white>Zoologico Andino</p>
+    <img src="descarga (1).jpg" width="800">
+</div>
+
+<!-- SECCIÓN HISTORIA -->
+<div id="historia" class="seccion">
+    <h2 style=color:white;>Historia</h2>
+    <p class="historia-texto" style="font-size:20px;">El Zoológico de Oruro, conocido como Zoológico Andino Municipal, es un centro de custodia de fauna silvestre situado en Bolivia. Ofrece un recorrido familiar, destacando por jaulas amplias para aves, como los cóndores, y áreas para pumas, manteniendo un entorno generalmente limpio y tranquilo, aunque con preocupaciones sobre el espacio para ciertos animales.</p>
+</div>
+
+<!-- SECCIÓN IMAGENES -->
+<div id="imágenes" class="seccion">
+    <h2>video de oruro</h2>
+
+    <video width="800" controls>
+	<source src="zoológico LOCAL.mp4" type="video/mp4">
+
+</div>
+
+<!-- SECCIÓN MAPA -->
+<div id="mapa" class="seccion">
+	<h2>Mapa de Oruro</h2>
+	<h2>Mapa del zoologico de Oruroa</h2>
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3794.983746210621!2d-67.12554872562733!3d-17.97949318054465!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x93e2b0eb67b092bd%3A0xa40c21e575489880!2sBioparque%20Municipal%20Andino%20de%20Oruro!5e0!3m2!1ses!2sbo!4v1772821071604!5m2!1ses!2sbo" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+	</div>
+</html>
